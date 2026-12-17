@@ -4,11 +4,10 @@ public class GBoard {
 
     public GBoard() {
         //Loops through the rows
-        char ch = "1";
         for (int i = 0; i < 3; i++) {
             //Loops through the columns
             for (int j = 0; j < 3; j++) {
-                board[i][j] = ch++;
+                board[i][j] = " ";
             }
         }
     }
