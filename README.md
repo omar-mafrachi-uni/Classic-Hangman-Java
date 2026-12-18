@@ -11,7 +11,7 @@ The Classic Hangman is a console based mini-game, where you have six tries to gu
 
 ## Project Structure
 
-    project-folder/
+    Class-Hangman-Java/
     ├── src/
     │   └── TheGame.java
     └── words.txt
